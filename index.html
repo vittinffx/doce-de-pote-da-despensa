@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doce de Pote da Despensa — comece com o que você já tem em casa</title>
+<meta name="description" content="Base da Despensa 7 em 1: 7 ingredientes que quase toda casa já tem viram sobremesas geladas no pote, com custo e preço de cada pote. Essencial R$ 14,90.">
+<style>
+  :root{--creme:#FFF9F4;--chocolate:#5A2A35;--caramelo:#B0742C;--vermelho:#7A1F35;--verde:#6A8E3E}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Georgia,"Times New Roman",serif;background:#FBE9E4;color:var(--chocolate);line-height:1.5}
+  .banner{width:100%;display:block}
+  .banner-mobile{display:none}
+  @media(max-width:700px){.banner-desktop{display:none}.banner-mobile{display:block}}
+  main{max-width:920px;margin:0 auto;padding:24px 18px 48px}
+  h1{font-size:clamp(26px,5vw,40px);line-height:1.15;text-align:center;margin:10px 0 12px}
+  .sub{text-align:center;font-size:clamp(16px,2.6vw,20px);max-width:680px;margin:0 auto 22px}
+  .mockup{width:100%;border-radius:16px;display:block;margin:0 auto 28px}
+  h2{font-size:clamp(21px,3.6vw,28px);text-align:center;margin:30px 0 14px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+  @media(max-width:700px){.cards{grid-template-columns:1fr}}
+  .card{background:#fff;border:2px solid #F3D9D2;border-radius:18px;padding:22px;display:flex;flex-direction:column}
+  .card.premium{background:#7A1F35;color:#FFF6EE;border-color:#7A1F35}
+  .card img{width:150px;border-radius:10px;margin:0 auto 14px;display:block}
+  .card h3{text-align:center;font-size:22px;margin-bottom:10px}
+  .card ul{list-style:none;margin:0 0 16px}
+  .card li{padding:5px 0 5px 26px;position:relative}
+  .card li::before{content:"✓";position:absolute;left:2px;color:var(--verde);font-weight:800}
+  .card.premium li::before{color:var(--caramelo)}
+  .preco{text-align:center;margin-top:auto}
+  .preco .de{opacity:.75;text-decoration:line-through;font-size:15px}
+  .preco .valor{font-size:36px;font-weight:900}
+  .preco .total{font-size:13px;opacity:.8;margin-bottom:12px}
+  .btn{display:block;width:100%;text-align:center;background:var(--vermelho);color:#fff;font-weight:800;font-size:18px;padding:16px;border:none;border-radius:12px;cursor:pointer;text-decoration:none}
+  .btn:active{transform:scale(.99)}
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:700px){.passos{grid-template-columns:1fr}}
+  .passo{background:#fff;border:2px solid #F3D9D2;border-radius:16px;padding:18px;text-align:center}
+  .passo b{display:block;font-size:17px;margin-bottom:6px}
+  .faq details{background:#fff;border:2px solid #F3D9D2;border-radius:14px;padding:14px 18px;margin-bottom:10px}
+  .faq summary{font-weight:700;cursor:pointer}
+  .faq p{margin-top:8px}
+  footer{text-align:center;font-size:13px;opacity:.75;margin-top:36px}
+  .overlay{position:fixed;inset:0;background:rgba(64,38,15,.72);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+  .overlay.aberto{display:flex}
+  .modal{background:#7A1F35;color:var(--creme);border-radius:20px;max-width:480px;width:100%;padding:28px 24px;text-align:center;position:relative;max-height:92vh;overflow:auto}
+  .modal .selo{background:var(--caramelo);color:var(--chocolate);font-weight:900;display:inline-block;padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:.04em}
+  .modal h2{margin:14px 0 8px;color:var(--creme)}
+  .modal ul{list-style:none;text-align:left;margin:14px auto;max-width:340px}
+  .modal li{padding:4px 0 4px 26px;position:relative}
+  .modal li::before{content:"✓";position:absolute;left:2px;color:var(--caramelo);font-weight:800}
+  .modal .de{text-decoration:line-through;opacity:.75}
+  .modal .valor{font-size:40px;font-weight:900}
+  .modal .mais{font-size:15px;margin-bottom:16px}
+  .recusar{background:none;border:none;color:var(--creme);text-decoration:underline;font-size:15px;margin-top:14px;cursor:pointer}
+  .fechar{position:absolute;top:10px;right:14px;background:none;border:none;color:var(--creme);font-size:24px;cursor:pointer}
+</style>
+</head>
+<body>
+<img class="banner banner-desktop" src="imagens/banner-desktop.jpg" alt="Doce de Pote da Despensa — você já tem os ingredientes em casa. Essencial R$ 14,90.">
+<img class="banner banner-mobile" src="imagens/capa-essencial.jpg" alt="Doce de Pote da Despensa — Essencial, 12 sabores, R$ 14,90.">
+<main>
+  <h1>Comece a vender doce de pote com o que você já tem em casa</h1>
+  <p class="sub">A <b>Base da Despensa 7 em 1</b> transforma 7 ingredientes que quase toda casa já tem em sobremesas geladas no pote — cada uma com <b>custo e preço calculados</b>, pra você não vender no chute.</p>
+  <img class="mockup" src="imagens/foto-potes.jpg" alt="Doce de Pote da Despensa: Essencial e Premium">
+
+  <h2>Como funciona</h2>
+  <div class="passos">
+    <div class="passo"><b>1. Uma base, vários sabores</b>Leite, leite condensado, creme de leite, açúcar, chocolate em pó, bolacha maisena e coco ralado viram a base de creme do cardápio.</div>
+    <div class="passo"><b>2. Monte no pote</b>Pavê de chocolate, prestígio, limão, maracujá, dois amores, mousse, pudim de pote e mais — em camadas, direto na geladeira.</div>
+    <div class="passo"><b>3. Saiba o seu preço</b>Cada sabor vem com a ficha de custo e preço por pote, pra você precificar com os seus custos reais.</div>
+  </div>
+
+  <h2>Escolha o seu</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="imagens/capa-essencial.jpg" alt="Capa do Essencial">
+      <h3>Essencial</h3>
+      <ul>
+        <li>Base da Despensa 7 em 1 completa</li>
+        <li><b>12 sabores</b> de despensa</li>
+        <li>Cardápio enxuto de <b>6 que gira</b></li>
+        <li>Custo e preço de cada pote (fichas prontas)</li>
+      </ul>
+      <div class="preco">
+        <div class="valor">R$ 14,90</div>
+        <div class="total">É o total que você paga, sem taxa escondida.</div>
+        <button class="btn" id="btn-essencial">Quero o Essencial</button>
+      </div>
+    </div>
+    <div class="card premium">
+      <img src="imagens/capa-premium.jpg" alt="Capa do Premium">
+      <h3>Premium</h3>
+      <ul>
+        <li>Tudo do Essencial</li>
+        <li><b>30 sabores no total</b> (12 + 18 novos)</li>
+        <li>Kits de encomenda e festa</li>
+        <li>Plano de venda de <b>7 dias</b></li>
+      </ul>
+      <div class="preco">
+        <div class="valor">R$ 29,90</div>
+        <div class="total">É o total que você paga, sem taxa escondida.</div>
+        <a class="btn" id="btn-premium" href="https://pay.cakto.com.br/h8tr7on_1547981">Quero o Premium</a>
+      </div>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:16px;font-size:14px">No checkout você pode adicionar, se quiser: etiquetas e cardápio editável, mensagens de WhatsApp que vendem e a calculadora de preço e lucro — R$ 6,90 cada.</p>
+
+  <h2>Perguntas rápidas</h2>
+  <div class="faq">
+    <details><summary>Preciso comprar ingrediente caro pra começar?</summary><p>Não. O cardápio foi feito com os 7 ingredientes da despensa. Limão e maracujá entram como variação quando você já tiver a fruta em casa.</p></details>
+    <details><summary>Como recebo o material?</summary><p>É digital: depois da compra aprovada, você acessa pela área de membros da Cakto, no celular ou no computador.</p></details>
+    <details><summary>O preço é esse mesmo no checkout?</summary><p>É. R$ 14,90 no Essencial e R$ 29,90 no Premium são os totais que você paga, sem taxa escondida.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia pela Cakto para pedir o reembolso.</p></details>
+  </div>
+
+  <footer>Doce de Pote da Despensa · Material digital · Garantia de 7 dias pela Cakto<br>Resultados de venda dependem da sua produção, dos seus custos e da sua divulgação.</footer>
+</main>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+  <div class="modal">
+    <button class="fechar" id="btn-fechar" aria-label="Fechar">×</button>
+    <span class="selo">DESCONTO ÚNICO</span>
+    <h2 id="modal-titulo">Você ganhou um desconto único!</h2>
+    <p>Leve o <b>Premium</b> por só <b>+R$ 10,00</b>:</p>
+    <ul>
+      <li>30 sabores no total (12 + 18 novos)</li>
+      <li>Kits de encomenda e festa</li>
+      <li>Plano de venda de 7 dias</li>
+    </ul>
+    <div class="de">de R$ 29,90</div>
+    <div class="valor">R$ 24,90</div>
+    <div class="mais">total que você paga, sem taxa escondida</div>
+    <a class="btn" id="btn-aceitar" href="https://pay.cakto.com.br/38pbhfg_1547944">Sim, quero o Premium por R$ 24,90</a>
+    <button class="recusar" id="btn-recusar">Não, quero só o Essencial por R$ 14,90</button>
+  </div>
+</div>
+
+<script>
+  var CHECKOUT_ESSENCIAL = "https://pay.cakto.com.br/egtgnze_1547668";
+  function comUtms(url){
+    var q = window.location.search;
+    if(!q) return url;
+    return url + (url.indexOf("?") === -1 ? q : "&" + q.slice(1));
+  }
+  ["btn-premium","btn-aceitar"].forEach(function(id){
+    var el = document.getElementById(id);
+    el.href = comUtms(el.getAttribute("href"));
+  });
+  var overlay = document.getElementById("overlay");
+  document.getElementById("btn-essencial").addEventListener("click", function(){
+    overlay.classList.add("aberto");
+  });
+  document.getElementById("btn-fechar").addEventListener("click", function(){
+    overlay.classList.remove("aberto");
+  });
+  document.getElementById("btn-recusar").addEventListener("click", function(){
+    window.location.href = comUtms(CHECKOUT_ESSENCIAL);
+  });
+  overlay.addEventListener("click", function(e){
+    if(e.target === overlay) overlay.classList.remove("aberto");
+  });
+</script>
+</body>
+</html>
